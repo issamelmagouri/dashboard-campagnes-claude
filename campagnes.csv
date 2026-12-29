@@ -1,0 +1,13 @@
+date,campagne,secteur,canal,version,envois,ouvertures,clics,desinscriptions,cout,chiffre_affaires
+2026-11-03,Solaire novembre,Habitat,Email,A,5000,900,100,12,200,800
+2026-11-03,Solaire novembre,Habitat,Email,B,5000,1200,150,10,200,1200
+2026-11-05,Crédit express,Crédit,SMS,A,3000,,90,8,300,600
+2026-11-05,Crédit express,Crédit,SMS,B,3000,,135,9,300,950
+2026-11-10,Mutuelle santé,Assurances,Email,A,8000,1600,160,25,320,1100
+2026-11-10,Mutuelle santé,Assurances,Email,B,8000,1500,140,40,320,900
+2026-11-17,Pompe à chaleur,Habitat,SMS,A,4000,,160,6,400,1500
+2026-11-17,Pompe à chaleur,Habitat,SMS,B,4000,,120,5,400,1000
+2026-11-24,Investissement locatif,Immobilier,Email,A,6000,1080,72,15,240,700
+2026-11-24,Investissement locatif,Immobilier,Email,B,6000,1440,120,14,240,1300
+2026-12-01,Regroupement de crédits,Crédit,Email,A,7000,1050,105,20,280,900
+2026-12-01,Regroupement de crédits,Crédit,Email,B,7000,1260,140,18,280,1250
